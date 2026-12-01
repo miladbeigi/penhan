@@ -5,7 +5,7 @@ go 1.26.5
 require (
 	filippo.io/age v1.3.2
 	github.com/ProtonMail/go-crypto v1.5.2
-	github.com/charmbracelet/huh v1.0.0
+	github.com/charmbracelet/huh v1.0.1
 	github.com/charmbracelet/x/term v0.2.2
 	github.com/hashicorp/vault/api v1.23.0
 	github.com/spf13/cobra v1.10.2
