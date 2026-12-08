@@ -3,7 +3,7 @@ module github.com/miladbeigi/penhan
 go 1.26.5
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/ProtonMail/go-crypto v1.5.2
 	github.com/charmbracelet/huh v1.0.1
 	github.com/charmbracelet/x/term v0.2.2
